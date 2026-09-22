@@ -7,68 +7,86 @@ import(GDPuc)
 import(madrat)
 import(magclass)
 import(mrdrivers)
-importFrom(dplyr,"%>%")
-importFrom(dplyr,.data)
-importFrom(dplyr,across)
-importFrom(dplyr,all_of)
-importFrom(dplyr,bind_cols)
-importFrom(dplyr,bind_rows)
-importFrom(dplyr,distinct)
-importFrom(dplyr,filter)
-importFrom(dplyr,full_join)
-importFrom(dplyr,group_by)
-importFrom(dplyr,left_join)
-importFrom(dplyr,matches)
-importFrom(dplyr,mutate)
-importFrom(dplyr,pull)
-importFrom(dplyr,relocate)
-importFrom(dplyr,rename)
-importFrom(dplyr,select)
-importFrom(dplyr,summarise)
-importFrom(madrat,calcOutput)
-importFrom(madrat,getISOlist)
-importFrom(madrat,readSource)
-importFrom(madrat,toolAggregate)
-importFrom(madrat,toolCountry2isocode)
-importFrom(madrat,toolCountryFill)
-importFrom(madrat,toolGetMapping)
-importFrom(magclass,"getItems<-")
-importFrom(magclass,"getNames<-")
-importFrom(magclass,"getSets<-")
-importFrom(magclass,add_dimension)
-importFrom(magclass,as.data.frame)
-importFrom(magclass,as.magpie)
-importFrom(magclass,collapseDim)
-importFrom(magclass,getItems)
-importFrom(magclass,getNames)
-importFrom(magclass,getYears)
-importFrom(magclass,mselect)
-importFrom(magclass,setItems)
-importFrom(magclass,setNames)
-importFrom(magclass,time_interpolate)
+importFrom(dplyr,
+  "%>%",
+  .data,
+  across,
+  all_of,
+  bind_cols,
+  bind_rows,
+  distinct,
+  filter,
+  full_join,
+  group_by,
+  left_join,
+  matches,
+  mutate,
+  pull,
+  relocate,
+  rename,
+  select,
+  summarise
+)
+importFrom(madrat,
+  calcOutput,
+  getISOlist,
+  readSource,
+  toolAggregate,
+  toolCountry2isocode,
+  toolCountryFill,
+  toolGetMapping
+)
+importFrom(magclass,
+  "getItems<-",
+  "getNames<-",
+  "getSets<-",
+  add_dimension,
+  as.data.frame,
+  as.magpie,
+  collapseDim,
+  getItems,
+  getNames,
+  getYears,
+  mselect,
+  setItems,
+  setNames,
+  time_interpolate
+)
 importFrom(magrittr,"%>%")
-importFrom(quitte,add_countrycode_)
-importFrom(quitte,as.quitte)
-importFrom(quitte,calc_addVariable)
-importFrom(quitte,character.data.frame)
-importFrom(readxl,excel_sheets)
-importFrom(readxl,read_excel)
-importFrom(readxl,read_xlsx)
-importFrom(rlang,"!!!")
-importFrom(rlang,"!!")
-importFrom(rlang,.data)
-importFrom(rlang,is_empty)
-importFrom(rlang,sym)
-importFrom(rlang,syms)
-importFrom(tibble,as_tibble)
-importFrom(tibble,tibble)
-importFrom(tidyr,complete)
-importFrom(tidyr,drop_na)
-importFrom(tidyr,nesting)
-importFrom(tidyr,pivot_longer)
-importFrom(tidyr,replace_na)
-importFrom(tidyr,separate_wider_delim)
-importFrom(tidyr,unite)
-importFrom(utils,read.csv)
-importFrom(utils,read.csv2)
-importFrom(utils,tail)
+importFrom(quitte,
+  add_countrycode_,
+  as.quitte,
+  calc_addVariable,
+  character.data.frame
+)
+importFrom(readxl,
+  excel_sheets,
+  read_excel,
+  read_xlsx
+)
+importFrom(rlang,
+  "!!!",
+  "!!",
+  .data,
+  is_empty,
+  sym,
+  syms
+)
+importFrom(tibble,
+  as_tibble,
+  tibble
+)
+importFrom(tidyr,
+  complete,
+  drop_na,
+  nesting,
+  pivot_longer,
+  replace_na,
+  separate_wider_delim,
+  unite
+)
+importFrom(utils,
+  read.csv,
+  read.csv2,
+  tail
+)
